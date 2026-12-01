@@ -21,7 +21,7 @@
     "@types/lodash": "^4.17.27",
     "css-loader": "^7.1.5",
     "jsdom": "^31.0.1",
-    "sass": "^1.107.0",
+    "sass": "^1.108.2",
     "sass-loader": "^17.1.0",
     "style-loader": "^4.0.0",
     "ts-loader": "^9.6.2",
