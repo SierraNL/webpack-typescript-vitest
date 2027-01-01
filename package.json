@@ -21,7 +21,7 @@
     "@types/lodash": "^4.17.28",
     "css-loader": "^7.1.5",
     "jsdom": "^31.3.0",
-    "sass": "^1.108.2",
+    "sass": "^2.3.0",
     "sass-loader": "^17.2.0",
     "style-loader": "^4.0.0",
     "ts-loader": "^10.0.0",
@@ -30,5 +30,10 @@
     "webpack": "^5.114.5",
     "webpack-cli": "^8.0.0",
     "webpack-dev-server": "^6.1.0"
+  },
+  "overrides": {
+    "vite": {
+      "sass": "$sass"
+    }
   }
 }
